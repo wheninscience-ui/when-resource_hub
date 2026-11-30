@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "count": 128,
   "auto_added": 0,
   "resources": [
@@ -34,7 +34,7 @@
       "mon": "Dec 2026",
       "added": "2026-11-08",
       "dl": "soon",
-      "days_left": 17,
+      "days_left": 10,
       "link_ok": true
     },
     {
@@ -69,7 +69,7 @@
       "mon": "Jan 2027",
       "added": "2026-11-08",
       "dl": "open",
-      "days_left": 43,
+      "days_left": 36,
       "link_ok": true
     },
     {
@@ -110,7 +110,7 @@
       ],
       "added": "2026-11-08",
       "dl": "open",
-      "days_left": 50,
+      "days_left": 43,
       "link_ok": true
     },
     {
@@ -2068,7 +2068,7 @@
       "mon": "Rolling",
       "added": "2026-11-08",
       "dl": "window",
-      "link_ok": false
+      "link_ok": true
     },
     {
       "cost": "Free",
