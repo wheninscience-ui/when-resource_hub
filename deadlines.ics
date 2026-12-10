@@ -3,58 +3,860 @@ VERSION:2.0
 PRODID:-//WHEN//Resource Hub//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:WHEN fellowship deadlines
-X-PUBLISHED-TTL:P1W
+X-WR-CALNAME:WHEN Resource Hub dates
+X-WR-CALDESC:Deadlines and usual opening months of fellowships and funding
+  for women and underrepresented researchers. https://wheninscience-ui.git
+ hub.io/when-resource_hub/
+X-PUBLISHED-TTL:P1D
+REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
 UID:69f99d428f9ce834@when-resource-hub
-DTSTAMP:20261207T193849Z
+DTSTAMP:20261210T131304Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: AHRC Stuart Hall Foundation Studentships (Sussex)
 DESCRIPTION:PhD studentships in media\, arts and humanities for Black Brit
  ish and British minority ethnic researchers\, with a three-month placemen
- t. Up to two awards. Closes at 16:00. Check the official page: https://ww
- w.sussex.ac.uk/study/fees-funding/phd-funding/view/1964-AHRC-Doctoral-Lan
- dscape-Award-Stuart-Hall-Foundation-Studentships
+ t.\nWho can apply: UK residents who identify with any Black\, Asian or ot
+ her minority ethnic group\, including Gypsy\, Roma and Irish Traveller.\n
+ Amount: Fees and stipend for 3.75 years\nUp to two awards. Closes at 16:0
+ 0.\nOfficial page: https://www.sussex.ac.uk/study/fees-funding/phd-fundin
+ g/view/1964-AHRC-Doctoral-Landscape-Award-Stuart-Hall-Foundation-Students
+ hips\nChecked by WHEN on 8 November 2026. Always confirm the details on t
+ he official page.\nWHEN Resource Hub: https://wheninscience-ui.github.io/
+ when-resource_hub/
 URL:https://www.sussex.ac.uk/study/fees-funding/phd-funding/view/1964-AHRC
  -Doctoral-Landscape-Award-Stuart-Hall-Foundation-Studentships
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
 DESCRIPTION:Two weeks left: AHRC Stuart Hall Foundation Studentships (Suss
  ex)
 END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Three days left: AHRC Stuart Hall Foundation Studentships (Sus
+ sex)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:df54f957a0898811@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: TREES environmental science PhD programme (London)
+DESCRIPTION:NERC-funded PhD studentships in environmental science across t
+ en partners\, including UCL\, King's\, Queen Mary\, Birkbeck\, Brunel\, R
+ oyal Holloway\, Kew and the Natural History Museum.\nWho can apply: Gradu
+ ates with a first or high upper second-class degree\, or a relevant Maste
+ r's. Contact the lead supervisor before applying. A small number of place
+ s cover overseas fees\, but none at Queen Mary in 2027.\nAmount: UK fees 
+ and the UKRI stipend\nCloses at 17:00. Every supervisor publishes an Acce
+ ss and Inclusion Statement on fieldwork and travel.\nOfficial page: https
+ ://www.trees-dla.ac.uk/apply\nChecked by WHEN on 10 December 2026. Always
+  confirm the details on the official page.\nWHEN Resource Hub: https://wh
+ eninscience-ui.github.io/when-resource_hub/
+URL:https://www.trees-dla.ac.uk/apply
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Two weeks left: TREES environmental science PhD programme (Lon
+ don)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Three days left: TREES environmental science PhD programme (Lo
+ ndon)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8361e69e097d0fff@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: ESRC Postdoctoral Fellowships at UBEL DTP
+DESCRIPTION:Four nine-month ESRC postdoctoral fellowships in the social sc
+ iences at the six UBEL DTP universities in London\, starting by 1 October
+  2027.\nWho can apply: Recent social science PhD graduates. Check the ESR
+ C call specification for the rules on PhD dates.\nPre-register by 23:59 o
+ n 18 December 2026. The fellowship develops research you have already don
+ e\, so new research cannot be funded.\nOfficial page: https://ubel-dtp.ac
+ .uk/postdoctoral-fellowships/\nChecked by WHEN on 10 December 2026. Alway
+ s confirm the details on the official page.\nWHEN Resource Hub: https://w
+ heninscience-ui.github.io/when-resource_hub/
+URL:https://ubel-dtp.ac.uk/postdoctoral-fellowships/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Two weeks left: ESRC Postdoctoral Fellowships at UBEL DTP
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Three days left: ESRC Postdoctoral Fellowships at UBEL DTP
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e685b74128458532@when-resource-hub
-DTSTAMP:20261207T193849Z
+DTSTAMP:20261210T131304Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Ruth Hayman Trust grants
 DESCRIPTION:Small grants for education and training costs\, such as exam f
- ees and materials\, for adults whose first language is not English. No gr
- ants for PhDs. Check the official page: https://ruthhaymantrust.org.uk/
+ ees and materials\, for adults whose first language is not English.\nWho 
+ can apply: Adults settled in the UK whose first language is not English\,
+  especially refugees and people seeking asylum.\nAmount: Usually £300 to
+  £500\nNo grants for PhDs.\nOfficial page: https://ruthhaymantrust.org.u
+ k/\nChecked by WHEN on 8 November 2026. Always confirm the details on the
+  official page.\nWHEN Resource Hub: https://wheninscience-ui.github.io/wh
+ en-resource_hub/
 URL:https://ruthhaymantrust.org.uk/
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
 DESCRIPTION:Two weeks left: Ruth Hayman Trust grants
 END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Three days left: Ruth Hayman Trust grants
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dca9577bd3740d80@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: UCL EPSRC Doctoral Landscape Award studentships
+DESCRIPTION:About 50 fully funded four-year PhD studentships in engineerin
+ g and the physical sciences at UCL\, chosen from around 130 advertised pr
+ ojects.\nWho can apply: Home and international applicants who meet UCL's 
+ entry requirements and those of the host department.\nAmount: Fees and st
+ ipend for 4 years\nCloses at noon UK time. UCL is closed over Christmas\,
+  so it is best to send the application and references by 16 December. Per
+ sonal details are hidden from panels at shortlisting.\nOfficial page: htt
+ ps://www.ucl.ac.uk/epsrc-doctoral-training/prospective-students/ucl-epsrc
+ -doctoral-landscape-award-uela-studentships\nChecked by WHEN on 10 Decemb
+ er 2026. Always confirm the details on the official page.\nWHEN Resource 
+ Hub: https://wheninscience-ui.github.io/when-resource_hub/
+URL:https://www.ucl.ac.uk/epsrc-doctoral-training/prospective-students/ucl
+ -epsrc-doctoral-landscape-award-uela-studentships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Two weeks left: UCL EPSRC Doctoral Landscape Award studentship
+ s
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Three days left: UCL EPSRC Doctoral Landscape Award studentshi
+ ps
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bf611aabb1f7de0a@when-resource-hub
-DTSTAMP:20261207T193849Z
+DTSTAMP:20261210T131304Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: ERC Consolidator Grants
 DESCRIPTION:Up to five years of funding to consolidate an independent team
-  and research programme at a host in Europe.  Check the official page: ht
- tps://erc.europa.eu/apply-grant/consolidator-grant
+  and research programme at a host in Europe.\nWho can apply: Researchers 
+ of any nationality with a PhD defended 5 to 15 years before 1 January 202
+ 7.\nTime limit: 5 to 15 years after the PhD\, longer with career breaks\n
+ Career breaks: Mothers add 18 months per child\, or the actual leave if l
+ onger. Documented paternity or parental leave\, long illness and clinical
+  training are also added.\nCan be held part-time.\nOfficial page: https:/
+ /erc.europa.eu/apply-grant/consolidator-grant\nChecked by WHEN on 8 Novem
+ ber 2026. Always confirm the details on the official page.\nWHEN Resource
+  Hub: https://wheninscience-ui.github.io/when-resource_hub/
 URL:https://erc.europa.eu/apply-grant/consolidator-grant
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
 DESCRIPTION:Two weeks left: ERC Consolidator Grants
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Three days left: ERC Consolidator Grants
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dba048215a160b19@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Deadline: LISS DTP social science PhD studentships (King's\, Queen
+  Mary\, Imperial)
+DESCRIPTION:ESRC-funded PhD studentships in the social sciences at King's 
+ College London\, Queen Mary and Imperial College London\, with or without
+  a Master's year first.\nWho can apply: Applicants with a named first sup
+ ervisor at King's\, Queen Mary or Imperial\, for a project that is at lea
+ st half social science. Home and international applicants can apply.\nAmo
+ unt: Fees and a stipend of £23\,805 a year (2026/27 rate)\nCan be held p
+ art-time.\nCloses at 17:00 GMT. Apply for admission to the university bef
+ ore the deadline. Nine studentships are reserved for home applicants who 
+ are underrepresented in LISS DTP\, including Black British applicants\, c
+ are-experienced applicants\, carers\, applicants with specific learning d
+ ifferences and applicants affected by war or forced displacement.\nOffici
+ al page: https://liss-dtp.ac.uk/applying-to-liss/open-competition/\nCheck
+ ed by WHEN on 10 December 2026. Always confirm the details on the officia
+ l page.\nWHEN Resource Hub: https://wheninscience-ui.github.io/when-resou
+ rce_hub/
+URL:https://liss-dtp.ac.uk/applying-to-liss/open-competition/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Two weeks left: LISS DTP social science PhD studentships (King
+ 's\, Queen Mary\, Imperial)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Three days left: LISS DTP social science PhD studentships (Kin
+ g's\, Queen Mary\, Imperial)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5292e131ddc02c4d@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Deadline: ESRC Postdoctoral Fellowships at LISS DTP
+DESCRIPTION:Four ESRC-funded postdoctoral fellowships in the social scienc
+ es at King's College London\, Queen Mary or Imperial College London\, sta
+ rting in October 2027.\nWho can apply: Social scientists who have been aw
+ arded the PhD\, or passed the viva with minor amendments\, by the deadlin
+ e\, with no more than 12 months of postdoctoral experience.\nCloses at 23
+ :59. The PhD must be awarded by 1 October 2027.\nOfficial page: https://l
+ iss-dtp.ac.uk/esrc-pdf/\nChecked by WHEN on 10 December 2026. Always conf
+ irm the details on the official page.\nWHEN Resource Hub: https://whenins
+ cience-ui.github.io/when-resource_hub/
+URL:https://liss-dtp.ac.uk/esrc-pdf/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Two weeks left: ESRC Postdoctoral Fellowships at LISS DTP
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Three days left: ESRC Postdoctoral Fellowships at LISS DTP
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5c2c240bc6b9db62@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Usually opens: Royal Society University Research Fellowships
+DESCRIPTION:Up to eight years of support for outstanding early-career scie
+ ntists to become independent research leaders.\nWho can apply: Early-care
+ er natural scientists of any nationality\, 3 to 8 years after the PhD\, w
+ ithout a permanent or tenure-track post.\nTime limit: 3 to 8 years after 
+ the PhD\, longer with career breaks\nCareer breaks: Parental leave and si
+ ck leave over four weeks add the same time\, up to six months. Caring\, i
+ ll health and time outside research are also considered.\nCan be held par
+ t-time.\nOfficial page: https://royalsociety.org/grants/university-resear
+ ch-fellowships/\nChecked by WHEN on 8 November 2026. Always confirm the d
+ etails on the official page.\nWHEN Resource Hub: https://wheninscience-ui
+ .github.io/when-resource_hub/
+URL:https://royalsociety.org/grants/university-research-fellowships/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: Royal Society University Research 
+ Fellowships
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b60cd274d33217de@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Usually opens: Royal Society Dorothy Hodgkin Fellowships
+DESCRIPTION:Fellowships for early-career researchers who need a flexible w
+ orking pattern\, for example because of caring responsibilities.\nWho can
+  apply: Natural scientists of any nationality without a permanent post\, 
+ up to six years after the PhD\, who need flexible support because of pare
+ ntal or caring duties or a health condition.\nTime limit: Up to 6 years a
+ fter the PhD\, longer with career breaks\nCareer breaks: Parental leave o
+ r sick leave over four weeks adds the same time\, up to six months. Part-
+ time work counts pro rata.\nCan be held part-time.\nThe Royal Society pag
+ e currently shows the scheme as closed. Check the next round on the offic
+ ial page.\nOfficial page: https://royalsociety.org/grants/dorothy-hodgkin
+ -fellowship/\nChecked by WHEN on 8 November 2026. Always confirm the deta
+ ils on the official page.\nWHEN Resource Hub: https://wheninscience-ui.gi
+ thub.io/when-resource_hub/
+URL:https://royalsociety.org/grants/dorothy-hodgkin-fellowship/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: Royal Society Dorothy Hodgkin Fell
+ owships
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1bc90be2fd0aed8a@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Usually opens: Royal Society Newton International Fellowships
+DESCRIPTION:Two years of funding for international postdoctoral researcher
+ s to come and work in the UK.\nWho can apply: Non-UK citizens working out
+ side the UK in the natural sciences\, with at most five years of full-tim
+ e postdoctoral experience.\nTime limit: Up to 5 years after the PhD\, lon
+ ger with career breaks\nCareer breaks: Parental leave or sick leave over 
+ four weeks adds the same time\, up to six months.\nCan be held part-time.
+ \nOfficial page: https://royalsociety.org/grants/newton-international-fel
+ lowships/\nChecked by WHEN on 8 November 2026. Always confirm the details
+  on the official page.\nWHEN Resource Hub: https://wheninscience-ui.githu
+ b.io/when-resource_hub/
+URL:https://royalsociety.org/grants/newton-international-fellowships/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: Royal Society Newton International
+  Fellowships
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0e1e7113eef8d829@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Usually opens: Leverhulme Early Career Fellowships
+DESCRIPTION:Three-year fellowships giving early-career researchers time to
+  build an independent line of work.\nWho can apply: Researchers with a UK
+  degree or UK academic post\, within four years of submitting the PhD\, w
+ ithout a permanent full-time academic post.\nTime limit: Up to 4 years af
+ ter the PhD\, longer with career breaks\nCareer breaks: You can ask for a
+ n exception to the four-year limit for maternity\, family commitments\, i
+ llness or disability.\nCan be held part-time.\nOfficial page: https://www
+ .leverhulme.ac.uk/early-career-fellowships\nChecked by WHEN on 8 November
+  2026. Always confirm the details on the official page.\nWHEN Resource Hu
+ b: https://wheninscience-ui.github.io/when-resource_hub/
+URL:https://www.leverhulme.ac.uk/early-career-fellowships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: Leverhulme Early Career Fellowship
+ s
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7d0477856afbdfc7@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Usually opens: British Academy Postdoctoral Fellowships
+DESCRIPTION:Three-year fellowships for early-career researchers in the hum
+ anities and social sciences.\nWho can apply: Early-career researchers in 
+ the humanities and social sciences\, within three years of the viva\, wit
+ h a UK doctorate or a strong link with UK academia.\nTime limit: Up to 3 
+ years after the PhD\, longer with career breaks\nCareer breaks: The three
+ -year window after the viva can be extended for maternity leave\, illness
+  or family commitments\, if agreed with the British Academy before applyi
+ ng.\nOfficial page: https://www.thebritishacademy.ac.uk/funding/british-a
+ cademy-postdoctoral-fellowships/\nChecked by WHEN on 8 November 2026. Alw
+ ays confirm the details on the official page.\nWHEN Resource Hub: https:/
+ /wheninscience-ui.github.io/when-resource_hub/
+URL:https://www.thebritishacademy.ac.uk/funding/british-academy-postdoctor
+ al-fellowships/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: British Academy Postdoctoral Fello
+ wships
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5fdc3238d30e6bd4@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Usually opens: 1851 Research Fellowship
+DESCRIPTION:Three-year fellowships for early-career scientists and enginee
+ rs with exceptional research potential.\nWho can apply: Science and engin
+ eering researchers with up to three years of postdoctoral experience who 
+ move to an approved UK institution.\nTime limit: Up to 3 years after the 
+ PhD\, longer with career breaks\nCareer breaks: Career breaks are not cou
+ nted in the three-year limit\, and parental or sick leave can extend the 
+ fellowship.\nCan be held part-time.\nOfficial page: https://royalcommissi
+ on1851.org/fellowships/research-fellowships\nChecked by WHEN on 8 Novembe
+ r 2026. Always confirm the details on the official page.\nWHEN Resource H
+ ub: https://wheninscience-ui.github.io/when-resource_hub/
+URL:https://royalcommission1851.org/fellowships/research-fellowships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: 1851 Research Fellowship
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0f80d6be1f8cc4ea@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Usually opens: Schmidt Science Fellows
+DESCRIPTION:Postdoctoral fellowship for scientists who want to pivot to a 
+ new field. Candidates are nominated by their university.\nWho can apply: 
+ Science\, engineering\, mathematics or computing PhDs who complete the Ph
+ D between 1 May 2026 and 30 June 2027 and are nominated by a partner inst
+ itution.\nOfficial page: https://schmidtsciencefellows.org/\nChecked by W
+ HEN on 8 November 2026. Always confirm the details on the official page.\
+ nWHEN Resource Hub: https://wheninscience-ui.github.io/when-resource_hub/
+URL:https://schmidtsciencefellows.org/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: Schmidt Science Fellows
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:de596df7827c7788@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Usually opens: L'Oréal-UNESCO For Women in Science\, UK and Irela
+ nd
+DESCRIPTION:Awards for early-career women scientists in the UK and Ireland
+ . Funds can be used flexibly\, for example for equipment\, childcare or t
+ ravel.\nOfficial page: https://www.forwomeninscience.com/authority/united
+ -kingdom-and-ireland---national-programmes\nChecked by WHEN on 7 November
+  2026. Always confirm the details on the official page.\nWHEN Resource Hu
+ b: https://wheninscience-ui.github.io/when-resource_hub/
+URL:https://www.forwomeninscience.com/authority/united-kingdom-and-ireland
+ ---national-programmes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: L'Oréal-UNESCO For Women in Scien
+ ce\, UK and Ireland
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1bcb14fc71e693bc@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Usually opens: Google PhD Fellowship
+DESCRIPTION:Support for PhD students in computer science and related field
+ s. Students are nominated by their university.\nOfficial page: https://re
+ search.google/programs-and-events/phd-fellowship/\nChecked by WHEN on 7 N
+ ovember 2026. Always confirm the details on the official page.\nWHEN Reso
+ urce Hub: https://wheninscience-ui.github.io/when-resource_hub/
+URL:https://research.google/programs-and-events/phd-fellowship/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: Google PhD Fellowship
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0186dfa1a65cd6ef@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Usually opens: UKRI studentships and doctoral training
+DESCRIPTION:How funded PhD places work in the UK and where to find them\, 
+ including doctoral training centres.\nOfficial page: https://www.ukri.org
+ /what-we-do/developing-people-and-skills/find-studentships-and-doctoral-t
+ raining/\nChecked by WHEN on 8 November 2026. Always confirm the details 
+ on the official page.\nWHEN Resource Hub: https://wheninscience-ui.github
+ .io/when-resource_hub/
+URL:https://www.ukri.org/what-we-do/developing-people-and-skills/find-stud
+ entships-and-doctoral-training/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: UKRI studentships and doctoral tra
+ ining
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:134e3a58c2302e64@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Usually opens: Chevening Scholarships
+DESCRIPTION:UK government scholarships for international students to do a 
+ one-year Master's in the UK.\nOfficial page: https://www.chevening.org/\n
+ Checked by WHEN on 8 November 2026. Always confirm the details on the off
+ icial page.\nWHEN Resource Hub: https://wheninscience-ui.github.io/when-r
+ esource_hub/
+URL:https://www.chevening.org/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: Chevening Scholarships
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ebe6b922bcc41670@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Usually opens: Commonwealth Scholarships
+DESCRIPTION:Scholarships for students from Commonwealth countries to study
+  for a Master's or PhD in the UK.\nOfficial page: https://cscuk.fcdo.gov.
+ uk/\nChecked by WHEN on 8 November 2026. Always confirm the details on th
+ e official page.\nWHEN Resource Hub: https://wheninscience-ui.github.io/w
+ hen-resource_hub/
+URL:https://cscuk.fcdo.gov.uk/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: Commonwealth Scholarships
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1828e245e31f656f@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Usually opens: NWO Talent Programme Veni
+DESCRIPTION:A personal grant of up to 320\,000 euros for recent PhD holder
+ s to develop their own research at a Dutch institution.\nWho can apply: R
+ esearchers from the Netherlands or abroad who obtained their PhD within t
+ hree years of the round's reference date.\nTime limit: Up to 3 years afte
+ r the PhD\nOfficial page: https://www.nwo.nl/en/researchprogrammes/nwo-ta
+ lent-programme\nChecked by WHEN on 8 November 2026. Always confirm the de
+ tails on the official page.\nWHEN Resource Hub: https://wheninscience-ui.
+ github.io/when-resource_hub/
+URL:https://www.nwo.nl/en/researchprogrammes/nwo-talent-programme
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: NWO Talent Programme Veni
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:431559152217cc65@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Usually opens: Black British Academic Futures scholarships (Oxford
+ )
+DESCRIPTION:Oxford graduate scholarships for Black British applicants\, co
+ vering course fees and living costs\, including for doctoral study.\nWho 
+ can apply: Graduate applicants who identify as Black British and give the
+ ir ethnicity in the Oxford application.\nAmount: Full fees and living cos
+ ts\nApply by your course's deadline in November\, December or January.\nO
+ fficial page: https://www.ox.ac.uk/admissions/graduate/access/academic-fu
+ tures\nChecked by WHEN on 8 November 2026. Always confirm the details on 
+ the official page.\nWHEN Resource Hub: https://wheninscience-ui.github.io
+ /when-resource_hub/
+URL:https://www.ox.ac.uk/admissions/graduate/access/academic-futures
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: Black British Academic Futures sch
+ olarships (Oxford)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7b51c8badf99b27f@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Usually opens: UCL Research Opportunity Scholarship
+DESCRIPTION:UCL PhD scholarships to address the under-representation of Bl
+ ack\, Asian and minority ethnic research students\, including in computer
+  science.\nWho can apply: Home-fee students. The latest published criteri
+ a named Black or Black British\, Bangladeshi and Pakistani UK residents.\
+ nAmount: Fees\, stipend and research costs\nSix studentships across UCL i
+ n 2026/27. Check the criteria for the new round.\nOfficial page: https://
+ www.ucl.ac.uk/engineering/computer-science/study/scholarships/postgraduat
+ e-research-scholarships\nChecked by WHEN on 8 November 2026. Always confi
+ rm the details on the official page.\nWHEN Resource Hub: https://wheninsc
+ ience-ui.github.io/when-resource_hub/
+URL:https://www.ucl.ac.uk/engineering/computer-science/study/scholarships/
+ postgraduate-research-scholarships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: UCL Research Opportunity Scholarsh
+ ip
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:43942bc029811af9@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Usually opens: B-MEntor mentoring programme
+DESCRIPTION:A one-year mentoring scheme for Black\, Asian and minority eth
+ nic staff at UCL\, Queen Mary\, King's\, UAL\, LSHTM and SOAS.\nWho can a
+ pply: Staff at partner institutions who identify as Black\, Asian\, mixed
+  or minority ethnic. Academic mentees are postdoctoral to lecturer level.
+ \nQueen Mary is a partner. Applications for 2026/27 are expected to open 
+ in November 2026.\nOfficial page: https://www.ucl.ac.uk/equality-diversit
+ y-inclusion/equality-areas/race-equality/b-mentor-mentoring-programme\nCh
+ ecked by WHEN on 8 November 2026. Always confirm the details on the offic
+ ial page.\nWHEN Resource Hub: https://wheninscience-ui.github.io/when-res
+ ource_hub/
+URL:https://www.ucl.ac.uk/equality-diversity-inclusion/equality-areas/race
+ -equality/b-mentor-mentoring-programme
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: B-MEntor mentoring programme
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4aa5767753aa89f2@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Coming up: BCSWomen Lovelace Colloquium
+DESCRIPTION:One-day UK conference with a poster contest for women and non-
+ binary students of computing.\nWho can apply: Women and non-binary underg
+ raduate and MSc students of computing in the UK.\nThe 2027 edition is on 
+ 8 April at the University of Birmingham. Bursaries usually cover travel.\
+ nOfficial page: https://bcswomenlovelace.bcs.org/\nChecked by WHEN on 9 N
+ ovember 2026. Always confirm the details on the official page.\nWHEN Reso
+ urce Hub: https://wheninscience-ui.github.io/when-resource_hub/
+URL:https://bcswomenlovelace.bcs.org/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Coming up this month: BCSWomen Lovelace Colloquium
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6e8b165014225742@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Coming up: Ada Lovelace Day
+DESCRIPTION:International celebration of women in science\, technology\, e
+ ngineering and maths\, with events about role models.\nWho can apply: Any
+ one can take part or organise a local event.\nHeld on the second Tuesday 
+ of October.\nOfficial page: https://findingada.com/\nChecked by WHEN on 9
+  November 2026. Always confirm the details on the official page.\nWHEN Re
+ source Hub: https://wheninscience-ui.github.io/when-resource_hub/
+URL:https://findingada.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Coming up this month: Ada Lovelace Day
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cae05cbf9ec34a39@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Usually opens: AHRC Doctoral Landscape Awards\, London and East of
+  England (LEAH)
+DESCRIPTION:AHRC-funded PhD studentships in the arts and humanities at 12 
+ universities\, including King's\, Queen Mary\, UCL\, Birkbeck\, SOAS\, th
+ e Royal College of Art and University of the Arts London.\nWho can apply:
+  Applicants for a PhD within the AHRC remit at one of the hub universitie
+ s. Up to 30% of awards can go to international students.\nAmount: Usually
+  fees\, stipend and research costs for 3.5 years\, pro rata for part-time
+ \nCan be held part-time.\nApply through the university where you want to 
+ study. At Queen Mary the deadline for 2027 entry was 1 December 2026\, wh
+ ile some universities close later\, for example UEA on 8 February 2027 an
+ d Essex on 15 February 2027.\nOfficial page: https://leah-dla.ac.uk/\nChe
+ cked by WHEN on 10 December 2026. Always confirm the details on the offic
+ ial page.\nWHEN Resource Hub: https://wheninscience-ui.github.io/when-res
+ ource_hub/
+URL:https://leah-dla.ac.uk/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: AHRC Doctoral Landscape Awards\, L
+ ondon and East of England (LEAH)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3747a121b0488f1b@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Usually opens: Royal Academy of Engineering Research Fellowships
+DESCRIPTION:Five years of funding for early-career engineering researchers
+  to build an independent research career.\nWho can apply: Early-career en
+ gineering researchers of any nationality\, hosted by an eligible UK unive
+ rsity or research organisation\, up to four years after the PhD.\nTime li
+ mit: Up to 4 years after the PhD\, longer with career breaks\nCareer brea
+ ks: Time for maternity or paternity leave\, sick leave\, caring or nation
+ al service can be considered. The 2026/27 round also allows six extra mon
+ ths without a reason.\nCan be held part-time.\nInvited applications for t
+ he 2026/27 round close on 10 December 2026.\nOfficial page: https://raeng
+ .org.uk/programmes-and-prizes/programmes/uk-grants-and-prizes/support-for
+ -research/research-fellowships/\nChecked by WHEN on 8 November 2026. Alwa
+ ys confirm the details on the official page.\nWHEN Resource Hub: https://
+ wheninscience-ui.github.io/when-resource_hub/
+URL:https://raeng.org.uk/programmes-and-prizes/programmes/uk-grants-and-pr
+ izes/support-for-research/research-fellowships/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: Royal Academy of Engineering Resea
+ rch Fellowships
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:22bb5d53d6853d21@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Usually opens: Marie Skłodowska-Curie Postdoctoral Fellowships
+DESCRIPTION:European fellowships for postdoctoral researchers to move coun
+ try and develop new skills.\nWho can apply: Researchers of any nationalit
+ y with up to eight years of research experience after the PhD\, who move 
+ to another country for the fellowship.\nTime limit: Up to 8 years after t
+ he PhD\, longer with career breaks\nCareer breaks: Career breaks and time
+  outside research are not counted in the eight years.\nCan be held part-t
+ ime.\nOfficial page: https://marie-sklodowska-curie-actions.ec.europa.eu/
+ actions/postdoctoral-fellowships\nChecked by WHEN on 8 November 2026. Alw
+ ays confirm the details on the official page.\nWHEN Resource Hub: https:/
+ /wheninscience-ui.github.io/when-resource_hub/
+URL:https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctor
+ al-fellowships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: Marie Skłodowska-Curie Postdoctor
+ al Fellowships
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b03199fced0a38c5@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Usually opens: ERC Starting Grants
+DESCRIPTION:Up to five years of funding for researchers up to 10 years aft
+ er their PhD to lead their own team.\nWho can apply: Researchers of any n
+ ationality with a PhD defended 0 to 10 years before 1 January 2027\, work
+ ing at least half time in Europe on the project.\nTime limit: Up to 10 ye
+ ars after the PhD\, longer with career breaks\nCareer breaks: Mothers add
+  18 months per child\, or the actual leave if longer. Documented paternit
+ y or parental leave\, long illness and clinical training are also added.\
+ nCan be held part-time.\nFrom the 2027 call the time limit changed to 0 t
+ o 10 years after the PhD (before\, 2 to 7).\nOfficial page: https://erc.e
+ uropa.eu/apply-grant/starting-grant\nChecked by WHEN on 8 November 2026. 
+ Always confirm the details on the official page.\nWHEN Resource Hub: http
+ s://wheninscience-ui.github.io/when-resource_hub/
+URL:https://erc.europa.eu/apply-grant/starting-grant
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: ERC Starting Grants
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:049abb0fb2bf4e62@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Usually opens: UBEL DTP social science PhD studentships (UCL\, Bir
+ kbeck\, SOAS\, LSHTM\, UEL\, Greenwich)
+DESCRIPTION:ESRC-funded PhD studentships in the social sciences at six Lon
+ don universities\, full-time or part-time.\nWho can apply: Home and inter
+ national applicants. No more than 30% of studentships can go to internati
+ onal students.\nAmount: Fees and a minimum stipend of £23\,805 a year (2
+ 026/27 rate)\nCan be held part-time.\nThere are three stages. For 2027 en
+ try\, pre-registration closed on 30 October 2026 and the preliminary appl
+ ication on 9 November 2026. Only shortlisted candidates send a full appli
+ cation\, by 1 February 2027.\nOfficial page: https://ubel-dtp.ac.uk/esrc-
+ studentships/\nChecked by WHEN on 10 December 2026. Always confirm the de
+ tails on the official page.\nWHEN Resource Hub: https://wheninscience-ui.
+ github.io/when-resource_hub/
+URL:https://ubel-dtp.ac.uk/esrc-studentships/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: UBEL DTP social science PhD studen
+ tships (UCL\, Birkbeck\, SOAS\, LSHTM\, UEL\, Greenwich)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:148d976444d1d397@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Usually opens: Royal Society Career Development Fellowship
+DESCRIPTION:A four-year fellowship for early-career researchers of Black h
+ eritage in the natural sciences at a UK host organisation.\nWho can apply
+ : Researchers of Black heritage\, including mixed Black heritage\, with a
+  PhD and less than 24 months of postdoctoral experience\, and a link to t
+ he UK.\nAmount: Up to £703\,800 over four years\nIncludes relocation and
+  visa costs.\nOfficial page: https://royalsociety.org/grants/career-devel
+ opment-fellowship\nChecked by WHEN on 8 November 2026. Always confirm the
+  details on the official page.\nWHEN Resource Hub: https://wheninscience-
+ ui.github.io/when-resource_hub/
+URL:https://royalsociety.org/grants/career-development-fellowship
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: Royal Society Career Development F
+ ellowship
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad1cbbafecaddf9f@when-resource-hub
+DTSTAMP:20261210T131304Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Usually opens: LIDo biosciences PhD programme (London)
+DESCRIPTION:A four-year BBSRC-funded PhD programme in the biosciences acro
+ ss eight London universities\, including UCL\, King's\, Queen Mary\, Birk
+ beck\, Royal Holloway and the Royal Veterinary College. Students choose l
+ ab rotations in the first year or a project with an industry partner.\nWh
+ o can apply: Home applicants\, and international applicants for up to 7 s
+ tudentships that cover overseas fees.\nAmount: Home fees and a stipend of
+  £23\,805 a year (London rate)\nApplications for 2027 closed on 1 Decemb
+ er 2026. They usually open on 1 October.\nOfficial page: https://www.lido
+ -dtp.ac.uk/apply\nChecked by WHEN on 10 December 2026. Always confirm the
+  details on the official page.\nWHEN Resource Hub: https://wheninscience-
+ ui.github.io/when-resource_hub/
+URL:https://www.lido-dtp.ac.uk/apply
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: LIDo biosciences PhD programme (Lo
+ ndon)
 END:VALARM
 END:VEVENT
 END:VCALENDAR

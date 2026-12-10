@@ -9,7 +9,7 @@
 | New rounds | The bot reads the official page of every fellowship. If the part of the page about dates and deadlines changes, it opens a GitHub Issue listing exactly which calls to check. GitHub emails you about every new Issue. |
 | Broken links | Listed in the same Issue. |
 | "Deadlines checked" date | Shown on the site after every run, and "Checked" on each entry. |
-| Deadline calendar | `deadlines.ics` is rebuilt every week. Anyone can subscribe to it in Outlook or Google Calendar and receive a reminder two weeks before each deadline. |
+| Calendar | `deadlines.ics` is rebuilt every week. It has every announced deadline (reminders two weeks and three days before) and, for calls without a date, a reminder on the first day of the month when they usually open (read from `window`). Each event includes who can apply, the amount, the time limit, the official link and the date it was checked. People subscribe from the "Add every date to your calendar" box on the site (Google, Outlook or Apple), so their calendar updates by itself. |
 | Monthly email | On the first Monday of each month the bot opens an Issue with a ready-to-send email (`DIGEST.md`) listing the deadlines of the next two months. Copy it to the mailing list. |
 
 ## What you do (about 10 minutes every one or two weeks)
@@ -54,6 +54,8 @@ Leave `deadline` empty if the next date is not announced yet. The site then show
 parental leave, illness or caring), `caring-costs` (funds can cover childcare or caring costs).
 
 Other optional fields, all from the official rules:
+
+- `fields`: the fields of research the resource is limited to, as a list: `"stem"` (science, technology, engineering, maths and medicine), `"social"` (social sciences) and `"humanities"` (arts and humanities). For example `"fields": ["humanities", "social"]` for the British Academy. Leave it out when the resource is open to every field. The site shows these in the Field filter and as a label on the card.
 
 - `c` can also be `Help with costs` (childcare, caring, travel or hardship grants) or `Part-time and flexible work`.
 - `amount`: short text such as `Up to £250`. It appears in bold under the title.

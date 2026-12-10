@@ -16,8 +16,8 @@ The GitHub Action runs this every Monday. Each run:
   4. Checks that links still work.
   5. Optionally adds items from RSS feeds (FEEDS below), marked "under review".
   6. Writes resources.json, which the website loads.
-  7. Writes deadlines.ics, a calendar of all upcoming deadlines that anyone can
-     subscribe to in Outlook or Google Calendar.
+  7. Writes deadlines.ics, a calendar of all announced deadlines and of the months
+     when calls usually open, that anyone can subscribe to in Google, Outlook or Apple.
   8. Writes DIGEST.md, a ready-to-send email of the deadlines in the next 60 days.
 
 Run locally:   python update_resources.py
@@ -163,22 +163,91 @@ def fold(line):
     return "\r\n".join(out)
 
 
+CAL_MONTHS = {"january": 1, "february": 2, "march": 3, "april": 4, "may": 5, "june": 6, "july": 7,
+              "august": 8, "september": 9, "october": 10, "november": 11, "december": 12,
+              "early spring": 3, "spring": 3, "early summer": 6, "summer": 6, "late summer": 8,
+              "early autumn": 9, "autumn": 9, "late autumn": 10, "winter": 12}
+
+
+def usual_opening(item):
+    """First day of the next month in which the call usually opens, read from "window", or None.
+    The first month or season named in the text wins ("November to January" gives November)."""
+    w = (item.get("window") or "").lower()
+    found = [(w.find(k), -len(k), k) for k in CAL_MONTHS if k in w]
+    if not found:
+        return None
+    m = CAL_MONTHS[min(found)[2]]
+    y = TODAY.year + (1 if (m < TODAY.month or (m == TODAY.month and TODAY.day > 1)) else 0)
+    return datetime.date(y, m, 1)
+
+
+def years_text(i):
+    lo, hi = i.get("min_years"), i.get("max_years")
+    if lo is not None and hi is not None:
+        return f"Up to {hi} years after the PhD" if lo == 0 else f"{lo} to {hi} years after the PhD"
+    if hi is not None:
+        return f"Up to {hi} years after the PhD"
+    if lo is not None:
+        return f"From {lo} years after the PhD"
+    return ""
+
+
+def event_text(i):
+    """The text people see inside the calendar event: what it is, who can apply and where to check."""
+    parts = [i.get("desc") or ""]
+    if i.get("who"):
+        parts.append("Who can apply: " + i["who"])
+    if i.get("amount"):
+        parts.append("Amount: " + i["amount"])
+    if years_text(i):
+        parts.append("Time limit: " + years_text(i) + (", longer with career breaks" if i.get("break_rule") else ""))
+    if i.get("break_rule"):
+        parts.append("Career breaks: " + i["break_rule"])
+    if i.get("part_time") is True or "part-time" in (i.get("ff") or []):
+        parts.append("Can be held part-time.")
+    if i.get("note"):
+        parts.append(i["note"])
+    parts.append("Official page: " + i.get("u", ""))
+    if i.get("checked"):
+        d = datetime.date.fromisoformat(i["checked"])
+        parts.append(f"Checked by WHEN on {d.day} {d:%B %Y}. Always confirm the details on the official page.")
+    parts.append("WHEN Resource Hub: " + SITE)
+    return "\\n".join(ics_escape(p) for p in parts if p)  # "\\n" is a line break inside an .ics text
+
+
 def write_calendar(items):
+    """deadlines.ics: announced deadlines (reminders two weeks and three days before) and the
+    months when calls without a date usually open (a reminder on the first day of that month)."""
     stamp = datetime.datetime.utcnow().strftime("%Y%m%dT%H%M%SZ")
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//WHEN//Resource Hub//EN", "CALSCALE:GREGORIAN",
-             "METHOD:PUBLISH", "X-WR-CALNAME:WHEN fellowship deadlines", "X-PUBLISHED-TTL:P1W"]
+             "METHOD:PUBLISH", "X-WR-CALNAME:WHEN Resource Hub dates",
+             fold("X-WR-CALDESC:Deadlines and usual opening months of fellowships and funding for women and underrepresented researchers. " + SITE),
+             "X-PUBLISHED-TTL:P1D", "REFRESH-INTERVAL;VALUE=DURATION:P1D"]
     for i in items:
-        if i.get("dl") not in ("open", "soon"):
+        if i.get("status", "published") != "published":
             continue
-        d = datetime.date.fromisoformat(i["deadline"])
-        uid = hashlib.sha1((i["t"] + i["deadline"]).encode("utf-8")).hexdigest()[:16]
+        if i.get("dl") in ("open", "soon") and i.get("deadline"):
+            d = datetime.date.fromisoformat(i["deadline"])
+            uid = hashlib.sha1((i["t"] + i["deadline"]).encode("utf-8")).hexdigest()[:16]
+            summary = "Deadline: " + i["t"]
+            alarms = [("-P14D", "Two weeks left: "), ("-P3D", "Three days left: ")]
+        else:
+            d = usual_opening(i)
+            if d is None:
+                continue
+            uid = hashlib.sha1((i["t"] + "opens" + d.isoformat()).encode("utf-8")).hexdigest()[:16]
+            event_like = i.get("c") in ("Conferences and communities", "Teaching and public engagement")
+            summary = ("Coming up: " if event_like else "Usually opens: ") + i["t"]
+            alarms = [("PT9H", "Coming up this month: " if event_like else "Check if this call is open: ")]
         lines += ["BEGIN:VEVENT", f"UID:{uid}@when-resource-hub", f"DTSTAMP:{stamp}",
                   f"DTSTART;VALUE=DATE:{d:%Y%m%d}", f"DTEND;VALUE=DATE:{d + datetime.timedelta(days=1):%Y%m%d}",
-                  fold("SUMMARY:Deadline: " + ics_escape(i["t"])),
-                  fold("DESCRIPTION:" + ics_escape((i.get("desc") or "") + " " + (i.get("note") or "") + " Check the official page: " + i.get("u", ""))),
+                  fold("SUMMARY:" + ics_escape(summary)),
+                  fold("DESCRIPTION:" + event_text(i)),
                   fold("URL:" + i.get("u", "")),
-                  "BEGIN:VALARM", "ACTION:DISPLAY", "TRIGGER:-P14D", fold("DESCRIPTION:Two weeks left: " + ics_escape(i["t"])), "END:VALARM",
-                  "END:VEVENT"]
+                  "TRANSP:TRANSPARENT"]
+        for trig, txt in alarms:
+            lines += ["BEGIN:VALARM", "ACTION:DISPLAY", f"TRIGGER:{trig}", fold("DESCRIPTION:" + ics_escape(txt + i["t"])), "END:VALARM"]
+        lines.append("END:VEVENT")
     lines.append("END:VCALENDAR")
     open("deadlines.ics", "w", encoding="utf-8", newline="").write("\r\n".join(lines) + "\r\n")
 
@@ -252,7 +321,7 @@ def write_digest(items):
         for e in events:
             d = datetime.date.fromisoformat(e["date"]).strftime("%a %-d %B")
             out.append(f"- {d}, {e.get('start', '')}: {e['title']}, {e.get('place', '')}. {e.get('link', '')}")
-    out += ["", f"All resources: {hub}", f"Every deadline in your calendar: {hub}deadlines.ics",
+    out += ["", f"All resources: {hub}", f"Every date in your calendar, updated every week: {hub}#calendar",
             f"Did the hub help you? Tell us in one click: {hub}#feedback", "",
             "Best wishes,", "The WHEN team"]
     open("DIGEST.md", "w", encoding="utf-8").write("\n".join(out) + "\n")
@@ -301,7 +370,7 @@ def write_digest(items):
             h.append(row(e["title"], e.get("link", ""), f"{d}, {e.get('start', '')}", e.get("place", "")))
     h.append(f'<tr><td style="padding:28px 32px"><a href="{hub}" style="display:inline-block;background:{violet};color:#ffffff;font-family:Courier New,monospace;font-weight:bold;font-size:15px;padding:12px 20px;text-decoration:none">Open the Resource Hub</a>'
              f'<div style="font-family:Arial,sans-serif;font-size:14px;color:{muted};margin-top:14px;line-height:1.5">'
-             f'<a href="{hub}deadlines.ics" style="color:{violet}">Add every deadline to your calendar</a> · '
+             f'<a href="{hub}#calendar" style="color:{violet}">Add every date to your calendar</a> · '
              f'<a href="{hub}#feedback" style="color:{violet}">Did the hub help you? Tell us in one click</a></div>'
              f'<div style="font-family:Arial,sans-serif;font-size:15px;color:{ink};margin-top:22px">Best wishes,<br>The WHEN team</div></td></tr>')
     h.append('</table></body></html>')

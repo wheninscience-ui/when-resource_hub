@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-07",
-  "count": 128,
+  "count": 136,
   "auto_added": 0,
   "resources": [
     {
@@ -33,8 +33,84 @@
       ],
       "mon": "Dec 2026",
       "added": "2026-11-08",
+      "fields": [
+        "humanities"
+      ],
       "dl": "soon",
-      "days_left": 3,
+      "days_left": 0,
+      "link_ok": true
+    },
+    {
+      "t": "TREES environmental science PhD programme (London)",
+      "u": "https://www.trees-dla.ac.uk/apply",
+      "c": "Funding opportunities",
+      "s": "Before PhD",
+      "scope": "UK",
+      "cost": "Free",
+      "window": "October to December (yearly)",
+      "deadline": "2026-12-14",
+      "opens": "",
+      "desc": "NERC-funded PhD studentships in environmental science across ten partners, including UCL, King's, Queen Mary, Birkbeck, Brunel, Royal Holloway, Kew and the Natural History Museum.",
+      "who": "Graduates with a first or high upper second-class degree, or a relevant Master's. Contact the lead supervisor before applying. A small number of places cover overseas fees, but none at Queen Mary in 2027.",
+      "amount": "UK fees and the UKRI stipend",
+      "note": "Closes at 17:00. Every supervisor publishes an Access and Inclusion Statement on fieldwork and travel.",
+      "ff": [],
+      "g": [],
+      "fields": [
+        "stem"
+      ],
+      "tags": [
+        "phd studentship",
+        "nerc",
+        "environmental science",
+        "doctoral landscape award",
+        "trees",
+        "london"
+      ],
+      "source": "curated",
+      "status": "published",
+      "checked": "2026-12-10",
+      "day": "14",
+      "mon": "Dec 2026",
+      "added": "2026-12-10",
+      "dl": "soon",
+      "days_left": 4,
+      "link_ok": true
+    },
+    {
+      "t": "ESRC Postdoctoral Fellowships at UBEL DTP",
+      "u": "https://ubel-dtp.ac.uk/postdoctoral-fellowships/",
+      "c": "Fellowships and awards",
+      "s": "Early career",
+      "scope": "UK",
+      "cost": "Free",
+      "window": "November to March (yearly)",
+      "deadline": "2026-12-18",
+      "opens": "",
+      "desc": "Four nine-month ESRC postdoctoral fellowships in the social sciences at the six UBEL DTP universities in London, starting by 1 October 2027.",
+      "who": "Recent social science PhD graduates. Check the ESRC call specification for the rules on PhD dates.",
+      "note": "Pre-register by 23:59 on 18 December 2026. The fellowship develops research you have already done, so new research cannot be funded.",
+      "ff": [],
+      "g": [],
+      "fields": [
+        "social"
+      ],
+      "tags": [
+        "fellowship",
+        "postdoc",
+        "esrc",
+        "social sciences",
+        "ubel",
+        "london"
+      ],
+      "source": "curated",
+      "status": "published",
+      "checked": "2026-12-10",
+      "day": "18",
+      "mon": "Dec 2026",
+      "added": "2026-12-10",
+      "dl": "soon",
+      "days_left": 8,
       "link_ok": true
     },
     {
@@ -68,6 +144,45 @@
       ],
       "mon": "Jan 2027",
       "added": "2026-11-08",
+      "dl": "open",
+      "days_left": 26,
+      "link_ok": true
+    },
+    {
+      "t": "UCL EPSRC Doctoral Landscape Award studentships",
+      "u": "https://www.ucl.ac.uk/epsrc-doctoral-training/prospective-students/ucl-epsrc-doctoral-landscape-award-uela-studentships",
+      "c": "Funding opportunities",
+      "s": "Before PhD",
+      "scope": "UK",
+      "cost": "Free",
+      "window": "Late October to early January (yearly)",
+      "deadline": "2027-01-08",
+      "opens": "",
+      "desc": "About 50 fully funded four-year PhD studentships in engineering and the physical sciences at UCL, chosen from around 130 advertised projects.",
+      "who": "Home and international applicants who meet UCL's entry requirements and those of the host department.",
+      "amount": "Fees and stipend for 4 years",
+      "note": "Closes at noon UK time. UCL is closed over Christmas, so it is best to send the application and references by 16 December. Personal details are hidden from panels at shortlisting.",
+      "ff": [],
+      "g": [],
+      "fields": [
+        "stem"
+      ],
+      "tags": [
+        "phd studentship",
+        "epsrc",
+        "engineering",
+        "physical sciences",
+        "computer science",
+        "doctoral landscape award",
+        "ucl",
+        "london"
+      ],
+      "source": "curated",
+      "status": "published",
+      "checked": "2026-12-10",
+      "day": "08",
+      "mon": "Jan 2027",
+      "added": "2026-12-10",
       "dl": "open",
       "days_left": 29,
       "link_ok": true
@@ -110,7 +225,90 @@
       ],
       "added": "2026-11-08",
       "dl": "open",
-      "days_left": 36,
+      "days_left": 33,
+      "link_ok": true
+    },
+    {
+      "t": "LISS DTP social science PhD studentships (King's, Queen Mary, Imperial)",
+      "u": "https://liss-dtp.ac.uk/applying-to-liss/open-competition/",
+      "c": "Funding opportunities",
+      "s": "Before PhD",
+      "scope": "UK",
+      "cost": "Free",
+      "window": "October to January (yearly)",
+      "deadline": "2027-01-20",
+      "opens": "",
+      "desc": "ESRC-funded PhD studentships in the social sciences at King's College London, Queen Mary and Imperial College London, with or without a Master's year first.",
+      "who": "Applicants with a named first supervisor at King's, Queen Mary or Imperial, for a project that is at least half social science. Home and international applicants can apply.",
+      "amount": "Fees and a stipend of £23,805 a year (2026/27 rate)",
+      "note": "Closes at 17:00 GMT. Apply for admission to the university before the deadline. Nine studentships are reserved for home applicants who are underrepresented in LISS DTP, including Black British applicants, care-experienced applicants, carers, applicants with specific learning differences and applicants affected by war or forced displacement.",
+      "part_time": true,
+      "ff": [
+        "part-time"
+      ],
+      "g": [
+        "race",
+        "carers",
+        "neurodivergent",
+        "refugee"
+      ],
+      "fields": [
+        "social"
+      ],
+      "tags": [
+        "phd studentship",
+        "esrc",
+        "social sciences",
+        "doctoral training partnership",
+        "liss",
+        "london",
+        "queen mary"
+      ],
+      "source": "curated",
+      "status": "published",
+      "checked": "2026-12-10",
+      "day": "20",
+      "mon": "Jan 2027",
+      "added": "2026-12-10",
+      "dl": "open",
+      "days_left": 41,
+      "link_ok": true
+    },
+    {
+      "t": "ESRC Postdoctoral Fellowships at LISS DTP",
+      "u": "https://liss-dtp.ac.uk/esrc-pdf/",
+      "c": "Fellowships and awards",
+      "s": "Early career",
+      "scope": "UK",
+      "cost": "Free",
+      "window": "Winter to March (yearly)",
+      "deadline": "2027-03-23",
+      "opens": "",
+      "desc": "Four ESRC-funded postdoctoral fellowships in the social sciences at King's College London, Queen Mary or Imperial College London, starting in October 2027.",
+      "who": "Social scientists who have been awarded the PhD, or passed the viva with minor amendments, by the deadline, with no more than 12 months of postdoctoral experience.",
+      "note": "Closes at 23:59. The PhD must be awarded by 1 October 2027.",
+      "ff": [],
+      "g": [],
+      "fields": [
+        "social"
+      ],
+      "tags": [
+        "fellowship",
+        "postdoc",
+        "esrc",
+        "social sciences",
+        "liss",
+        "london",
+        "queen mary"
+      ],
+      "source": "curated",
+      "status": "published",
+      "checked": "2026-12-10",
+      "day": "23",
+      "mon": "Mar 2027",
+      "added": "2026-12-10",
+      "dl": "open",
+      "days_left": 103,
       "link_ok": true
     },
     {
@@ -145,6 +343,9 @@
         "part-time"
       ],
       "added": "2026-10-01",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": false
     },
@@ -185,6 +386,9 @@
       "ext": "leave",
       "note": "The Royal Society page currently shows the scheme as closed. Check the next round on the official page.",
       "added": "2026-10-01",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -223,6 +427,9 @@
         "part-time"
       ],
       "added": "2026-10-01",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": false
     },
@@ -351,6 +558,10 @@
       "who": "Early-career researchers in the humanities and social sciences, within three years of the viva, with a UK doctorate or a strong link with UK academia.",
       "ext": "leave",
       "added": "2026-10-01",
+      "fields": [
+        "humanities",
+        "social"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -386,6 +597,9 @@
         "part-time"
       ],
       "added": "2026-10-01",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -488,6 +702,9 @@
       "who": "Science, engineering, mathematics or computing PhDs who complete the PhD between 1 May 2026 and 30 June 2027 and are nominated by a partner institution.",
       "ext": null,
       "added": "2026-10-01",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -557,6 +774,9 @@
         "caring-costs"
       ],
       "added": "2026-10-01",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": false
     },
@@ -583,6 +803,9 @@
       "status": "published",
       "checked": "2026-11-07",
       "added": "2026-10-01",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -634,6 +857,9 @@
       "status": "published",
       "checked": "2026-11-07",
       "added": "2026-10-01",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -938,6 +1164,9 @@
         "lgbtq"
       ],
       "added": "2026-10-01",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -1018,6 +1247,9 @@
       "status": "published",
       "checked": "2026-11-08",
       "added": "2026-11-08",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -1044,6 +1276,9 @@
       "status": "published",
       "checked": "2026-11-08",
       "added": "2026-11-08",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -1071,6 +1306,9 @@
       "status": "published",
       "checked": "2026-11-08",
       "added": "2026-11-08",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -1097,6 +1335,9 @@
       "status": "published",
       "checked": "2026-11-08",
       "added": "2026-11-08",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -1176,6 +1417,9 @@
       "status": "published",
       "checked": "2026-11-08",
       "added": "2026-11-08",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -1201,6 +1445,9 @@
       "status": "published",
       "checked": "2026-11-08",
       "added": "2026-11-08",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -1317,6 +1564,9 @@
       "status": "published",
       "checked": "2026-11-08",
       "added": "2026-11-08",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -1658,6 +1908,9 @@
       ],
       "mon": "Rolling",
       "added": "2026-11-08",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -1692,6 +1945,9 @@
       ],
       "mon": "Rolling",
       "added": "2026-11-08",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -1726,6 +1982,9 @@
       ],
       "mon": "Rolling",
       "added": "2026-11-08",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -1762,6 +2021,9 @@
       ],
       "mon": "Rolling",
       "added": "2026-11-08",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -1796,6 +2058,9 @@
       ],
       "mon": "Rolling",
       "added": "2026-11-08",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -1830,6 +2095,9 @@
       ],
       "mon": "Rolling",
       "added": "2026-11-08",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -1864,6 +2132,9 @@
       ],
       "mon": "Rolling",
       "added": "2026-11-08",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -2266,6 +2537,9 @@
       ],
       "mon": "Yearly",
       "added": "2026-11-08",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -2299,6 +2573,9 @@
       ],
       "mon": "Yearly",
       "added": "2026-11-08",
+      "fields": [
+        "social"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -2430,6 +2707,9 @@
       ],
       "mon": "Rolling",
       "added": "2026-11-08",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -3006,6 +3286,9 @@
         "wes"
       ],
       "mon": "Rolling",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -3037,6 +3320,9 @@
         "it"
       ],
       "mon": "Rolling",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -3068,6 +3354,9 @@
         "stem"
       ],
       "mon": "Rolling",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -3099,6 +3388,9 @@
         "bcs"
       ],
       "mon": "Rolling",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -3130,6 +3422,9 @@
         "students"
       ],
       "mon": "April",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -3161,6 +3456,9 @@
         "conference"
       ],
       "mon": "Rolling",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -3192,6 +3490,9 @@
         "women"
       ],
       "mon": "Yearly",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -3223,6 +3524,9 @@
         "acm"
       ],
       "mon": "Rolling",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -3254,6 +3558,9 @@
         "women"
       ],
       "mon": "October",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -3285,6 +3592,9 @@
         "mentoring"
       ],
       "mon": "Rolling",
+      "fields": [
+        "stem"
+      ],
       "dl": "window",
       "link_ok": true
     },
@@ -3829,6 +4139,46 @@
       "link_ok": false
     },
     {
+      "t": "AHRC Doctoral Landscape Awards, London and East of England (LEAH)",
+      "u": "https://leah-dla.ac.uk/",
+      "c": "Funding opportunities",
+      "s": "Before PhD",
+      "scope": "UK",
+      "cost": "Free",
+      "window": "October to February (each university sets its own deadline)",
+      "deadline": "",
+      "opens": "",
+      "desc": "AHRC-funded PhD studentships in the arts and humanities at 12 universities, including King's, Queen Mary, UCL, Birkbeck, SOAS, the Royal College of Art and University of the Arts London.",
+      "who": "Applicants for a PhD within the AHRC remit at one of the hub universities. Up to 30% of awards can go to international students.",
+      "amount": "Usually fees, stipend and research costs for 3.5 years, pro rata for part-time",
+      "note": "Apply through the university where you want to study. At Queen Mary the deadline for 2027 entry was 1 December 2026, while some universities close later, for example UEA on 8 February 2027 and Essex on 15 February 2027.",
+      "part_time": true,
+      "ff": [
+        "part-time"
+      ],
+      "g": [],
+      "fields": [
+        "humanities"
+      ],
+      "tags": [
+        "phd studentship",
+        "ahrc",
+        "arts and humanities",
+        "doctoral landscape award",
+        "leah",
+        "london",
+        "queen mary"
+      ],
+      "source": "curated",
+      "status": "published",
+      "checked": "2026-12-10",
+      "day": "",
+      "mon": "October to February (each university sets its own deadline)",
+      "added": "2026-12-10",
+      "dl": "window",
+      "link_ok": true
+    },
+    {
       "t": "Royal Academy of Engineering Research Fellowships",
       "u": "https://raeng.org.uk/programmes-and-prizes/programmes/uk-grants-and-prizes/support-for-research/research-fellowships/",
       "c": "Fellowships and awards",
@@ -3861,6 +4211,9 @@
         "part-time"
       ],
       "added": "2026-10-01",
+      "fields": [
+        "stem"
+      ],
       "dl": "closed",
       "link_ok": true
     },
@@ -3942,6 +4295,45 @@
       "link_ok": true
     },
     {
+      "t": "UBEL DTP social science PhD studentships (UCL, Birkbeck, SOAS, LSHTM, UEL, Greenwich)",
+      "u": "https://ubel-dtp.ac.uk/esrc-studentships/",
+      "c": "Funding opportunities",
+      "s": "Before PhD",
+      "scope": "UK",
+      "cost": "Free",
+      "window": "September (pre-registration by the end of October)",
+      "deadline": "2026-10-30",
+      "opens": "",
+      "desc": "ESRC-funded PhD studentships in the social sciences at six London universities, full-time or part-time.",
+      "who": "Home and international applicants. No more than 30% of studentships can go to international students.",
+      "amount": "Fees and a minimum stipend of £23,805 a year (2026/27 rate)",
+      "note": "There are three stages. For 2027 entry, pre-registration closed on 30 October 2026 and the preliminary application on 9 November 2026. Only shortlisted candidates send a full application, by 1 February 2027.",
+      "part_time": true,
+      "ff": [
+        "part-time"
+      ],
+      "g": [],
+      "fields": [
+        "social"
+      ],
+      "tags": [
+        "phd studentship",
+        "esrc",
+        "social sciences",
+        "doctoral training partnership",
+        "ubel",
+        "london"
+      ],
+      "source": "curated",
+      "status": "published",
+      "checked": "2026-12-10",
+      "day": "",
+      "mon": "Next: September (pre-registration by the end of October)",
+      "added": "2026-12-10",
+      "dl": "closed",
+      "link_ok": true
+    },
+    {
       "cost": "Free",
       "source": "curated",
       "status": "published",
@@ -3973,6 +4365,46 @@
       "phd_needed": true,
       "mon": "Next: Autumn (yearly)",
       "added": "2026-11-08",
+      "fields": [
+        "stem"
+      ],
+      "dl": "closed",
+      "link_ok": true
+    },
+    {
+      "t": "LIDo biosciences PhD programme (London)",
+      "u": "https://www.lido-dtp.ac.uk/apply",
+      "c": "Funding opportunities",
+      "s": "Before PhD",
+      "scope": "UK",
+      "cost": "Free",
+      "window": "October to December (yearly)",
+      "deadline": "2026-12-01",
+      "opens": "",
+      "desc": "A four-year BBSRC-funded PhD programme in the biosciences across eight London universities, including UCL, King's, Queen Mary, Birkbeck, Royal Holloway and the Royal Veterinary College. Students choose lab rotations in the first year or a project with an industry partner.",
+      "who": "Home applicants, and international applicants for up to 7 studentships that cover overseas fees.",
+      "amount": "Home fees and a stipend of £23,805 a year (London rate)",
+      "note": "Applications for 2027 closed on 1 December 2026. They usually open on 1 October.",
+      "ff": [],
+      "g": [],
+      "fields": [
+        "stem"
+      ],
+      "tags": [
+        "phd studentship",
+        "bbsrc",
+        "biosciences",
+        "doctoral training partnership",
+        "lido",
+        "london",
+        "queen mary"
+      ],
+      "source": "curated",
+      "status": "published",
+      "checked": "2026-12-10",
+      "day": "",
+      "mon": "Next: October to December (yearly)",
+      "added": "2026-12-10",
       "dl": "closed",
       "link_ok": true
     }
