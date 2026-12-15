@@ -1,82 +1,8 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-15",
   "count": 136,
   "auto_added": 0,
   "resources": [
-    {
-      "cost": "Free",
-      "source": "curated",
-      "status": "published",
-      "checked": "2026-11-08",
-      "day": "10",
-      "opens": "",
-      "deadline": "2026-12-10",
-      "ff": [],
-      "t": "AHRC Stuart Hall Foundation Studentships (Sussex)",
-      "u": "https://www.sussex.ac.uk/study/fees-funding/phd-funding/view/1964-AHRC-Doctoral-Landscape-Award-Stuart-Hall-Foundation-Studentships",
-      "c": "Funding opportunities",
-      "s": "Before PhD",
-      "scope": "UK",
-      "window": "December (yearly)",
-      "desc": "PhD studentships in media, arts and humanities for Black British and British minority ethnic researchers, with a three-month placement.",
-      "who": "UK residents who identify with any Black, Asian or other minority ethnic group, including Gypsy, Roma and Irish Traveller.",
-      "amount": "Fees and stipend for 3.75 years",
-      "note": "Up to two awards. Closes at 16:00.",
-      "g": [
-        "race"
-      ],
-      "tags": [
-        "phd studentship",
-        "ahrc",
-        "arts and humanities",
-        "minority ethnic"
-      ],
-      "mon": "Dec 2026",
-      "added": "2026-11-08",
-      "fields": [
-        "humanities"
-      ],
-      "dl": "soon",
-      "days_left": 0,
-      "link_ok": true
-    },
-    {
-      "t": "TREES environmental science PhD programme (London)",
-      "u": "https://www.trees-dla.ac.uk/apply",
-      "c": "Funding opportunities",
-      "s": "Before PhD",
-      "scope": "UK",
-      "cost": "Free",
-      "window": "October to December (yearly)",
-      "deadline": "2026-12-14",
-      "opens": "",
-      "desc": "NERC-funded PhD studentships in environmental science across ten partners, including UCL, King's, Queen Mary, Birkbeck, Brunel, Royal Holloway, Kew and the Natural History Museum.",
-      "who": "Graduates with a first or high upper second-class degree, or a relevant Master's. Contact the lead supervisor before applying. A small number of places cover overseas fees, but none at Queen Mary in 2027.",
-      "amount": "UK fees and the UKRI stipend",
-      "note": "Closes at 17:00. Every supervisor publishes an Access and Inclusion Statement on fieldwork and travel.",
-      "ff": [],
-      "g": [],
-      "fields": [
-        "stem"
-      ],
-      "tags": [
-        "phd studentship",
-        "nerc",
-        "environmental science",
-        "doctoral landscape award",
-        "trees",
-        "london"
-      ],
-      "source": "curated",
-      "status": "published",
-      "checked": "2026-12-10",
-      "day": "14",
-      "mon": "Dec 2026",
-      "added": "2026-12-10",
-      "dl": "soon",
-      "days_left": 4,
-      "link_ok": true
-    },
     {
       "t": "ESRC Postdoctoral Fellowships at UBEL DTP",
       "u": "https://ubel-dtp.ac.uk/postdoctoral-fellowships/",
@@ -110,7 +36,7 @@
       "mon": "Dec 2026",
       "added": "2026-12-10",
       "dl": "soon",
-      "days_left": 8,
+      "days_left": 3,
       "link_ok": true
     },
     {
@@ -144,8 +70,8 @@
       ],
       "mon": "Jan 2027",
       "added": "2026-11-08",
-      "dl": "open",
-      "days_left": 26,
+      "dl": "soon",
+      "days_left": 21,
       "link_ok": true
     },
     {
@@ -184,7 +110,7 @@
       "mon": "Jan 2027",
       "added": "2026-12-10",
       "dl": "open",
-      "days_left": 29,
+      "days_left": 24,
       "link_ok": true
     },
     {
@@ -225,7 +151,7 @@
       ],
       "added": "2026-11-08",
       "dl": "open",
-      "days_left": 33,
+      "days_left": 28,
       "link_ok": true
     },
     {
@@ -271,7 +197,7 @@
       "mon": "Jan 2027",
       "added": "2026-12-10",
       "dl": "open",
-      "days_left": 41,
+      "days_left": 36,
       "link_ok": true
     },
     {
@@ -308,7 +234,7 @@
       "mon": "Mar 2027",
       "added": "2026-12-10",
       "dl": "open",
-      "days_left": 103,
+      "days_left": 98,
       "link_ok": true
     },
     {
@@ -4398,6 +4324,78 @@
         "lido",
         "london",
         "queen mary"
+      ],
+      "source": "curated",
+      "status": "published",
+      "checked": "2026-12-10",
+      "day": "",
+      "mon": "Next: October to December (yearly)",
+      "added": "2026-12-10",
+      "dl": "closed",
+      "link_ok": true
+    },
+    {
+      "cost": "Free",
+      "source": "curated",
+      "status": "published",
+      "checked": "2026-11-08",
+      "day": "",
+      "opens": "",
+      "deadline": "2026-12-10",
+      "ff": [],
+      "t": "AHRC Stuart Hall Foundation Studentships (Sussex)",
+      "u": "https://www.sussex.ac.uk/study/fees-funding/phd-funding/view/1964-AHRC-Doctoral-Landscape-Award-Stuart-Hall-Foundation-Studentships",
+      "c": "Funding opportunities",
+      "s": "Before PhD",
+      "scope": "UK",
+      "window": "December (yearly)",
+      "desc": "PhD studentships in media, arts and humanities for Black British and British minority ethnic researchers, with a three-month placement.",
+      "who": "UK residents who identify with any Black, Asian or other minority ethnic group, including Gypsy, Roma and Irish Traveller.",
+      "amount": "Fees and stipend for 3.75 years",
+      "note": "Up to two awards. Closes at 16:00.",
+      "g": [
+        "race"
+      ],
+      "tags": [
+        "phd studentship",
+        "ahrc",
+        "arts and humanities",
+        "minority ethnic"
+      ],
+      "mon": "Next: December (yearly)",
+      "added": "2026-11-08",
+      "fields": [
+        "humanities"
+      ],
+      "dl": "closed",
+      "link_ok": true
+    },
+    {
+      "t": "TREES environmental science PhD programme (London)",
+      "u": "https://www.trees-dla.ac.uk/apply",
+      "c": "Funding opportunities",
+      "s": "Before PhD",
+      "scope": "UK",
+      "cost": "Free",
+      "window": "October to December (yearly)",
+      "deadline": "2026-12-14",
+      "opens": "",
+      "desc": "NERC-funded PhD studentships in environmental science across ten partners, including UCL, King's, Queen Mary, Birkbeck, Brunel, Royal Holloway, Kew and the Natural History Museum.",
+      "who": "Graduates with a first or high upper second-class degree, or a relevant Master's. Contact the lead supervisor before applying. A small number of places cover overseas fees, but none at Queen Mary in 2027.",
+      "amount": "UK fees and the UKRI stipend",
+      "note": "Closes at 17:00. Every supervisor publishes an Access and Inclusion Statement on fieldwork and travel.",
+      "ff": [],
+      "g": [],
+      "fields": [
+        "stem"
+      ],
+      "tags": [
+        "phd studentship",
+        "nerc",
+        "environmental science",
+        "doctoral landscape award",
+        "trees",
+        "london"
       ],
       "source": "curated",
       "status": "published",

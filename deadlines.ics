@@ -10,72 +10,8 @@ X-WR-CALDESC:Deadlines and usual opening months of fellowships and funding
 X-PUBLISHED-TTL:P1D
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
-UID:69f99d428f9ce834@when-resource-hub
-DTSTAMP:20261210T131304Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Deadline: AHRC Stuart Hall Foundation Studentships (Sussex)
-DESCRIPTION:PhD studentships in media\, arts and humanities for Black Brit
- ish and British minority ethnic researchers\, with a three-month placemen
- t.\nWho can apply: UK residents who identify with any Black\, Asian or ot
- her minority ethnic group\, including Gypsy\, Roma and Irish Traveller.\n
- Amount: Fees and stipend for 3.75 years\nUp to two awards. Closes at 16:0
- 0.\nOfficial page: https://www.sussex.ac.uk/study/fees-funding/phd-fundin
- g/view/1964-AHRC-Doctoral-Landscape-Award-Stuart-Hall-Foundation-Students
- hips\nChecked by WHEN on 8 November 2026. Always confirm the details on t
- he official page.\nWHEN Resource Hub: https://wheninscience-ui.github.io/
- when-resource_hub/
-URL:https://www.sussex.ac.uk/study/fees-funding/phd-funding/view/1964-AHRC
- -Doctoral-Landscape-Award-Stuart-Hall-Foundation-Studentships
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P14D
-DESCRIPTION:Two weeks left: AHRC Stuart Hall Foundation Studentships (Suss
- ex)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:Three days left: AHRC Stuart Hall Foundation Studentships (Sus
- sex)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:df54f957a0898811@when-resource-hub
-DTSTAMP:20261210T131304Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Deadline: TREES environmental science PhD programme (London)
-DESCRIPTION:NERC-funded PhD studentships in environmental science across t
- en partners\, including UCL\, King's\, Queen Mary\, Birkbeck\, Brunel\, R
- oyal Holloway\, Kew and the Natural History Museum.\nWho can apply: Gradu
- ates with a first or high upper second-class degree\, or a relevant Maste
- r's. Contact the lead supervisor before applying. A small number of place
- s cover overseas fees\, but none at Queen Mary in 2027.\nAmount: UK fees 
- and the UKRI stipend\nCloses at 17:00. Every supervisor publishes an Acce
- ss and Inclusion Statement on fieldwork and travel.\nOfficial page: https
- ://www.trees-dla.ac.uk/apply\nChecked by WHEN on 10 December 2026. Always
-  confirm the details on the official page.\nWHEN Resource Hub: https://wh
- eninscience-ui.github.io/when-resource_hub/
-URL:https://www.trees-dla.ac.uk/apply
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P14D
-DESCRIPTION:Two weeks left: TREES environmental science PhD programme (Lon
- don)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P3D
-DESCRIPTION:Three days left: TREES environmental science PhD programme (Lo
- ndon)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:8361e69e097d0fff@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: ESRC Postdoctoral Fellowships at UBEL DTP
@@ -103,7 +39,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e685b74128458532@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Ruth Hayman Trust grants
@@ -130,7 +66,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dca9577bd3740d80@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: UCL EPSRC Doctoral Landscape Award studentships
@@ -163,7 +99,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bf611aabb1f7de0a@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: ERC Consolidator Grants
@@ -192,7 +128,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dba048215a160b19@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Deadline: LISS DTP social science PhD studentships (King's\, Queen
@@ -229,7 +165,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5292e131ddc02c4d@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Deadline: ESRC Postdoctoral Fellowships at LISS DTP
@@ -257,7 +193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5c2c240bc6b9db62@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:Usually opens: Royal Society University Research Fellowships
@@ -283,7 +219,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b60cd274d33217de@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:Usually opens: Royal Society Dorothy Hodgkin Fellowships
@@ -311,7 +247,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1bc90be2fd0aed8a@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Usually opens: Royal Society Newton International Fellowships
@@ -336,7 +272,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0e1e7113eef8d829@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Usually opens: Leverhulme Early Career Fellowships
@@ -361,7 +297,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7d0477856afbdfc7@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Usually opens: British Academy Postdoctoral Fellowships
@@ -388,7 +324,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5fdc3238d30e6bd4@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:Usually opens: 1851 Research Fellowship
@@ -412,7 +348,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0f80d6be1f8cc4ea@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Usually opens: Schmidt Science Fellows
@@ -433,7 +369,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:de596df7827c7788@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Usually opens: L'Oréal-UNESCO For Women in Science\, UK and Irela
@@ -456,7 +392,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1bcb14fc71e693bc@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Usually opens: Google PhD Fellowship
@@ -475,7 +411,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0186dfa1a65cd6ef@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:Usually opens: UKRI studentships and doctoral training
@@ -497,7 +433,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:134e3a58c2302e64@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Usually opens: Chevening Scholarships
@@ -516,7 +452,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ebe6b922bcc41670@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Usually opens: Commonwealth Scholarships
@@ -535,7 +471,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1828e245e31f656f@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:Usually opens: NWO Talent Programme Veni
@@ -557,7 +493,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:431559152217cc65@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
 SUMMARY:Usually opens: Black British Academic Futures scholarships (Oxford
@@ -582,7 +518,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7b51c8badf99b27f@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
 SUMMARY:Usually opens: UCL Research Opportunity Scholarship
@@ -608,7 +544,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:43942bc029811af9@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Usually opens: B-MEntor mentoring programme
@@ -633,7 +569,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4aa5767753aa89f2@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Coming up: BCSWomen Lovelace Colloquium
@@ -654,7 +590,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6e8b165014225742@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
 SUMMARY:Coming up: Ada Lovelace Day
@@ -674,7 +610,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cae05cbf9ec34a39@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
 SUMMARY:Usually opens: AHRC Doctoral Landscape Awards\, London and East of
@@ -703,7 +639,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3747a121b0488f1b@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Usually opens: Royal Academy of Engineering Research Fellowships
@@ -732,7 +668,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:22bb5d53d6853d21@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Usually opens: Marie Skłodowska-Curie Postdoctoral Fellowships
@@ -758,7 +694,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b03199fced0a38c5@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Usually opens: ERC Starting Grants
@@ -784,7 +720,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:049abb0fb2bf4e62@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Usually opens: UBEL DTP social science PhD studentships (UCL\, Bir
@@ -811,7 +747,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:148d976444d1d397@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Usually opens: Royal Society Career Development Fellowship
@@ -835,7 +771,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ad1cbbafecaddf9f@when-resource-hub
-DTSTAMP:20261210T131304Z
+DTSTAMP:20261215T014917Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
 SUMMARY:Usually opens: LIDo biosciences PhD programme (London)
@@ -857,6 +793,58 @@ ACTION:DISPLAY
 TRIGGER:PT9H
 DESCRIPTION:Check if this call is open: LIDo biosciences PhD programme (Lo
  ndon)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2c613cc1d2670b34@when-resource-hub
+DTSTAMP:20261215T014917Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Usually opens: AHRC Stuart Hall Foundation Studentships (Sussex)
+DESCRIPTION:PhD studentships in media\, arts and humanities for Black Brit
+ ish and British minority ethnic researchers\, with a three-month placemen
+ t.\nWho can apply: UK residents who identify with any Black\, Asian or ot
+ her minority ethnic group\, including Gypsy\, Roma and Irish Traveller.\n
+ Amount: Fees and stipend for 3.75 years\nUp to two awards. Closes at 16:0
+ 0.\nOfficial page: https://www.sussex.ac.uk/study/fees-funding/phd-fundin
+ g/view/1964-AHRC-Doctoral-Landscape-Award-Stuart-Hall-Foundation-Students
+ hips\nChecked by WHEN on 8 November 2026. Always confirm the details on t
+ he official page.\nWHEN Resource Hub: https://wheninscience-ui.github.io/
+ when-resource_hub/
+URL:https://www.sussex.ac.uk/study/fees-funding/phd-funding/view/1964-AHRC
+ -Doctoral-Landscape-Award-Stuart-Hall-Foundation-Studentships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: AHRC Stuart Hall Foundation Studen
+ tships (Sussex)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3638e663437c8136@when-resource-hub
+DTSTAMP:20261215T014917Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Usually opens: TREES environmental science PhD programme (London)
+DESCRIPTION:NERC-funded PhD studentships in environmental science across t
+ en partners\, including UCL\, King's\, Queen Mary\, Birkbeck\, Brunel\, R
+ oyal Holloway\, Kew and the Natural History Museum.\nWho can apply: Gradu
+ ates with a first or high upper second-class degree\, or a relevant Maste
+ r's. Contact the lead supervisor before applying. A small number of place
+ s cover overseas fees\, but none at Queen Mary in 2027.\nAmount: UK fees 
+ and the UKRI stipend\nCloses at 17:00. Every supervisor publishes an Acce
+ ss and Inclusion Statement on fieldwork and travel.\nOfficial page: https
+ ://www.trees-dla.ac.uk/apply\nChecked by WHEN on 10 December 2026. Always
+  confirm the details on the official page.\nWHEN Resource Hub: https://wh
+ eninscience-ui.github.io/when-resource_hub/
+URL:https://www.trees-dla.ac.uk/apply
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Check if this call is open: TREES environmental science PhD pr
+ ogramme (London)
 END:VALARM
 END:VEVENT
 END:VCALENDAR
